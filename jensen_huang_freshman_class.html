@@ -229,6 +229,21 @@
       }
       .classnote strong{ color:var(--ink); }
 
+      /* ---------- latest progress (p16) ---------- */
+      .ev{
+        display:inline-block; vertical-align:.18em; margin-left:.55rem;
+        padding:.12rem .65rem; border-radius:999px; border:2px solid var(--green);
+        color:var(--green-bright); font-size:.52em; font-weight:900; letter-spacing:.08em; white-space:nowrap;
+      }
+      .ev.report{ border-color:var(--amber); color:var(--amber); }
+      .ev.comment{ border-color:var(--cyan); color:var(--cyan); }
+      .pending-flag{
+        display:inline-block; margin-top:1rem; padding:.35rem .8rem;
+        border:1px dashed var(--amber); border-radius:.4rem; color:var(--amber);
+        font-size:clamp(1rem,2vw,1.3rem); font-weight:900; letter-spacing:.06em;
+      }
+      .see-result{ margin-top:1.4rem; font-size:clamp(.9rem,1.7vw,1.05rem); color:var(--muted); font-weight:500; }
+
       @media (prefers-reduced-motion: reduce){
         html{ scroll-behavior:auto; }
       }
@@ -250,7 +265,8 @@
         <a href="#p12">自我規範</a>
         <a href="#p13">後續追蹤</a>
         <a href="#p14">查證補完</a>
-        <a href="#p15">討論題</a>
+        <a href="#p16">最新進展</a>
+        <a href="#p17">討論題</a>
       </nav>
     </header>
 
@@ -278,7 +294,7 @@
 
       <!-- 1 -->
       <section class="slide hero" id="p1">
-        <p class="pageno">01 <span class="of">/ 15</span></p>
+        <p class="pageno">01 <span class="of">/ 17</span></p>
         <h1>黃仁勳<br />怎麼被<span class="hl">幹掉</span>的？</h1>
         <p class="sub">掌舵輝達 33 年，<span class="days">下台只花 5 天</span>。</p>
         <figure>
@@ -289,7 +305,7 @@
 
       <!-- 2 -->
       <section class="slide" id="p2">
-        <p class="pageno">02 <span class="of">/ 15</span></p>
+        <p class="pageno">02 <span class="of">/ 17</span></p>
         <h2>先分清楚：<br /><span class="hl">三層事實</span>，不能混成一層</h2>
         <div class="ladder">
           <div class="rung">
@@ -309,7 +325,7 @@
 
       <!-- 3 -->
       <section class="slide" id="p3">
-        <p class="pageno">03 <span class="of">/ 15</span></p>
+        <p class="pageno">03 <span class="of">/ 17</span></p>
         <h2>五天雪崩<br /><span class="hl">時間軸</span></h2>
         <div class="timeline">
           <div class="trow"><div class="date">11/06</div><div class="what">媒體報導關係是「戀愛關係」<small>輝達法務長親自登門，黃仁勳隨後決定面對。</small></div></div>
@@ -327,7 +343,7 @@
       <section class="slide" id="p4">
         <div class="split">
           <div>
-            <p class="pageno">04 <span class="of">/ 15</span></p>
+            <p class="pageno">04 <span class="of">/ 17</span></p>
             <h2>為什麼私事<br />會變<span class="warn">國安</span>？</h2>
             <p class="lead">因為對象的公司，正站在晶片出口管制的最敏感位置。</p>
             <p class="note">Megaspeed 在東南亞設資料中心，買輝達最先進的晶片，再把算力租給中國科技公司——等於替中國開了一道買不到晶片的後門。美國正在查這件事。當執行長的私生活和這條調查線交會，<strong>「他是不是被設計接近的？」就從八卦變成情報問題</strong>。記者的功課，是把這條因果鏈查清楚，而不是直接跳到結論。</p>
@@ -341,7 +357,7 @@
 
       <!-- 5 -->
       <section class="slide" id="p5">
-        <p class="pageno">05 <span class="of">/ 15</span></p>
+        <p class="pageno">05 <span class="of">/ 17</span></p>
         <h2>「間諜」兩個字，<br /><span class="bad">證據到哪裡</span>？</h2>
         <p class="lead">前白宮科技顧問 David Sacks 公開拆解了這條敘事，逐項點名：</p>
         <div class="ladder">
@@ -356,7 +372,7 @@
       <section class="slide" id="p6">
         <div class="split">
           <div>
-            <p class="pageno">06 <span class="of">/ 15</span></p>
+            <p class="pageno">06 <span class="of">/ 17</span></p>
             <h2>Tim Sweeney 的<br /><span class="hl">反擊</span></h2>
             <p class="lead">Epic Games 創辦人 Tim Sweeney 轉發 Sacks 的拆解，直接點名記者：</p>
             <blockquote style="margin-top:1.2rem">
@@ -378,7 +394,7 @@
 
       <!-- 7 -->
       <section class="slide" id="p7">
-        <p class="pageno">07 <span class="of">/ 15</span></p>
+        <p class="pageno">07 <span class="of">/ 17</span></p>
         <h2>另一邊：<br />《經濟學人》直接<span class="warn">下判決</span></h2>
         <blockquote>
           <p>「<span class="en">Jensen Huang must go.</span>」<br />「這種有罪不罰的文化必須結束。」<br />「醜聞像海綿，會吸住所有事。」</p>
@@ -404,7 +420,7 @@
             <figcaption><strong>Colette Kress</strong>——2013 年加入輝達任財務長，先前在思科、微軟做財務。她接的是<strong>臨時</strong>執行長，董事會還在找正式接班人。她說會在黃仁勳 33 年的基礎上，繼續推進輝達的 AI 領導地位。注意她每天第一場會是跟以色列團隊開——因為輝達收購 Mellanox 後約 12% 員工在以色列，<strong>那是工作排程，不是族裔結論</strong>。這一點，下一頁還會再談。</figcaption>
           </figure>
           <div>
-            <p class="pageno">08 <span class="of">/ 15</span></p>
+            <p class="pageno">08 <span class="of">/ 17</span></p>
             <h2>兩邊都不是<br /><span class="hl">中立</span>的</h2>
             <div class="versus" style="grid-template-columns:1fr; margin-top:1rem">
               <div class="side eco">
@@ -430,7 +446,7 @@
 
       <!-- 9 -->
       <section class="slide" id="p9">
-        <p class="pageno">09 <span class="of">/ 15</span></p>
+        <p class="pageno">09 <span class="of">/ 17</span></p>
         <h2>電視系大一要學會的：<br />先問 <span class="hl">三個問題</span></h2>
         <ol class="biglist">
           <li><span class="n">Q1</span><span>證據在哪裡？<small>是當事人承認、文件、具名官員，還是「匿名消息人士」？證據等級不同，標題的確定程度就要不同。</small></span></li>
@@ -441,7 +457,7 @@
 
       <!-- 10 -->
       <section class="slide" id="p10">
-        <p class="pageno">10 <span class="of">/ 15</span></p>
+        <p class="pageno">10 <span class="of">/ 17</span></p>
         <h2>要<span class="bad">避免</span>的四件事</h2>
         <ol class="biglist bad">
           <li><span class="n">✕</span><span>把「被指控」寫成「就是」<small>「疑似間諜」和「間諜」差一個字，差一個人的一生。標題省字，不能省掉「疑似」「被指」。</small></span></li>
@@ -453,7 +469,7 @@
 
       <!-- 11 -->
       <section class="slide" id="p11">
-        <p class="pageno">11 <span class="of">/ 15</span></p>
+        <p class="pageno">11 <span class="of">/ 17</span></p>
         <h2>倫理紅線：<br /><span class="hl">四條</span></h2>
         <ol class="biglist">
           <li><span class="n">1</span><span>無罪推定<small>在證據成立之前，被指控者——包括被指為間諜的黃樂——都不是罪人。報導的語氣要守住這條線。</small></span></li>
@@ -465,7 +481,7 @@
 
       <!-- 12 -->
       <section class="slide" id="p12">
-        <p class="pageno">12 <span class="of">/ 15</span></p>
+        <p class="pageno">12 <span class="of">/ 17</span></p>
         <h2>自我規範：<br />發文前 <span class="hl">30 秒</span></h2>
         <p class="lead">按下送出之前，逐項默唸一次：</p>
         <ul class="checklist">
@@ -479,7 +495,7 @@
 
             <!-- 13 / 後續追蹤 -->
       <section class="slide" id="p13">
-        <p class="pageno">13 <span class="of">/ 15</span></p>
+        <p class="pageno">13 <span class="of">/ 17</span></p>
         <h2>辭職不是結束：<br /><span class="hl">後續追蹤</span></h2>
         <p class="lead">人下台了，故事還在往前跑——而且每個人的說法，都跟著位置變了。</p>
         <div class="timeline">
@@ -514,11 +530,12 @@
             <p>① 據報導，黃仁勳已聘請 <strong>Paul Weiss</strong> 律師事務所因應後續。② 據報導，Kress 將輝達對 OpenAI 俄亥俄資料中心的融資承諾<strong>砍掉一半</strong>。兩件都還停在「據報導」這一層——<strong>放進時間軸可以，寫成定論不行</strong>，這就是第 02 頁證據分層的實戰。</p>
           </div>
         </div>
+        <p class="see-result">以上事件的結果，見第 16 頁。</p>
       </section>
 
       <!-- 14 / 查證補完＋產業與台灣視角 -->
       <section class="slide" id="p14">
-        <p class="pageno">14 <span class="of">/ 15</span></p>
+        <p class="pageno">14 <span class="of">/ 17</span></p>
         <h2>補查證：警告 5 月就送到，<br />白宮<span class="warn">慢了半年</span></h2>
         <p class="lead">私事一句帶過——他承認了一段婚外關係，董事會因此動手。這頁查的是另一條線：間諜警告在白宮繞了半年，誰收到、誰沒動作。</p>
         <div class="timeline">
@@ -553,9 +570,54 @@
 
       <!-- 15 -->
       <section class="slide finale" id="p15">
-        <p class="pageno">15 <span class="of">/ 15</span></p>
+        <p class="pageno">15 <span class="of">/ 17</span></p>
         <h2>摧毀一個人<br />只要五天。<br /><span class="hl">查證，要更久。</span></h2>
         <p class="lead">記者的工作是查證，不是加入摧毀。</p>
+        <p class="note">但故事沒有在第 13 頁停下來——11 天後，他回來了。下一頁是截至 12/03 的最新進展，每一件事都標明證據等級。</p>
+      </section>
+
+      <!-- 16 / 最新進展 -->
+      <section class="slide" id="p16">
+        <p class="pageno">16 <span class="of">/ 17</span></p>
+        <h2>最新進展：<br />11 天後回鍋，<br /><span class="hl">董事會自己打臉自己</span></h2>
+        <p class="lead">辭職 11 天後，他回來了。這一頁只放查證過的事，並標明每一件的證據等級：<strong>已證實／報導／評論（議員說法）</strong>。</p>
+        <div class="ladder">
+          <div class="rung">
+            <p class="tag">11/17 財報：Kress 首考過關，董事會說不回鍋<span class="ev">已證實</span></p>
+            <p>輝達 Q3 FY2027 營收 <strong>1,158 億美元、年增 103%</strong>，優於市場預期 1,093 億；資料中心營收 <strong>1,076 億、年增 110%</strong>；non-GAAP EPS <strong>2.68 美元</strong>（預期 2.47）；Q4 指引 <strong>1,300 億美元</strong>（預期 1,253 億）；盤後股價漲約 6%。Vera Rubin NVL72 已出貨，Kress 稱之為「<strong>explosive start</strong>」。但財報電話會上，董事會主席 Harvey Jones 明說：董事會一致接受辭職、「<strong>無意讓黃仁勳回鍋</strong>」，並拒答他的去留問題。這是輝達上市近 28 年來，<strong>第一次沒有黃仁勳主持的財報電話會</strong>。</p>
+          </div>
+          <div class="rung mid">
+            <p class="tag">11/18–11/20：拒絕回鍋，股價探底<span class="ev">已證實</span><span class="ev report">含報導</span></p>
+            <p>11/18 <strong>穆迪維持 Aa1 評級、展望由正向調為穩定</strong>；11/19 董事會聘請 <strong>Heidrick &amp; Struggles</strong> 尋找永久 CEO，並成立貿易安全委員會；<strong>AP 報導</strong>董事會拒絕了黃仁勳的回鍋提議。11/20 股價收在 <strong>52 週低點 124.50 美元</strong>——從 11/12 到 11/20 累計跌了 <strong>24%</strong>。11/25 <strong>標普</strong>再把 NVDA 的 AA 評級列入<strong>負面觀察</strong>，展開 90 天審查，理由是治理與關鍵人物風險。</p>
+          </div>
+          <div class="rung">
+            <p class="tag">11/22–11/23：大逆轉回鍋<span class="ev">已證實</span><span class="ev report">含報導</span></p>
+            <p>11/22（週日）董事會<strong>全票通過</strong>，11/23 以 8-K 公告：黃仁勳<strong>立即回任總裁、執行長與董事</strong>。董事會給的理由是：與他多次會談後，滿意他的坦率與領導能力，加上美國政府高層的意見，認定回鍋<strong>沒有國安風險</strong>；Kress 回任財務長、Jones 續任主席，獨立調查繼續進行。股價 11/23 單日大漲 <strong>31%</strong>，是 2003 年以來最佳單日表現，市值一天增加約 <strong>9,600 億美元</strong>；11/24 回吐約 6%。另有兩則停在報導層級：<strong>Semafor 報導</strong>川普打進董事會會議力挺回鍋；<strong>Bloomberg Law 報導</strong>這次投票未先徵詢公司高層。</p>
+          </div>
+          <div class="rung mid">
+            <p class="tag">12/1–12/3：國會逐字訪談<span class="ev">已證實</span><span class="ev comment">含議員說法</span></p>
+            <p>12/1 黃仁勳接受眾院外交委員會與中國委員會長達 <strong>12 小時</strong>的閉門逐字訪談；他的書面聲明稱：<strong>不認為 Alice Huang 是間諜、從未接獲美方的防禦簡報</strong>。會後兩黨議員說法完全不同——民主黨 <strong>Meeks</strong> 稱，黃仁勳在宣誓下承認<strong>部分晶片確實被轉運到中國</strong>（與先前否認不同）、承認<strong>經常刪除訊息</strong>（包括與總統的訊息，並承諾今後保留）、白宮曾提醒他作證要「<strong>謹慎一點</strong>」；共和黨 <strong>Mast</strong> 則稱不滿意，指他多次回答「<strong>我不知道／我不記得</strong>」，批評這是「<strong>蓄意視而不見</strong>」。Meeks 另稱，H200 放行前輝達曾捐 <strong>2,500 萬美元</strong>給白宮宴會廳——這是<strong>議員說法層級，輝達並未證實</strong>。12/2 法務長 Tim Teter 接受訪談；12/3 參議院銀行委員會舉行公開聽證，黃仁勳是<strong>唯一證人</strong>（美東時間上午 10 點、台北時間晚上 11 點）。</p>
+          </div>
+          <div class="rung">
+            <p class="tag">12/3：參院書面證詞先公布，Megaspeed 立場鬆動<span class="ev">已證實</span></p>
+            <p>黃仁勳提交給參議院銀行委員會的書面證詞（2026-12-03）先行公布，Megaspeed 的說法與 12/1 眾院訪談不同：12/1 他說「據我所知，Megaspeed 沒有轉運晶片」；12/3 證詞改寫「我先前不認為 Megaspeed 在轉運晶片……看到近期媒體報導提出更多疑問，我想查個水落石出，輝達會繼續調查、配合政府調查」。但證詞同時維持：輝達沒有把管制晶片賣給「據信現在或未來會轉運」的客戶——這是立場鬆動，不是認罪。證詞另寫：從未向 Alice Huang 提供敏感機密、從未接獲美方防禦簡報；並承認婚外情、承擔全部責任。另據報導，眾院議員稱法務長 Teter 12/2 的證詞與黃仁勳 12/1 的說法有出入（報導層級）。</p>
+          </div>
+          <div class="rung">
+            <p class="tag">12/3 晚：參院公開聽證現場問答<span class="ev">已證實</span></p>
+            <p>參議院銀行委員會公開聽證（美東 12/3 上午 10:00、台北時間 23:00 開場，歷時逾 3 小時）結束，黃仁勳是唯一證人。黃仁勳在公開聽證上親口承認「電腦連同我們的晶片被走私」，首度公開承認輝達晶片遭走私至中國，與先前「無證據」的說法不同；兩黨議員質疑其判斷力，參議院並投票傳喚商務部長 Lutnick 於 12/17 作證。NVDA 當日僅跌 0.8%。後續追蹤點：12/17 Lutnick 作證；輝達董事會是否被傳喚尚未確認——多家報導稱議員呼籲傳喚，僅 Lutnick 的 12/17 傳票已確認投票通過。</p>
+          </div>
+        </div>
+        <blockquote>
+          <p>同一個董事會：11/17 說「無意回鍋」，6 天後全票通過回鍋。市場也一樣：先跌 24%，再一天漲 31%。剪法不同，人就不同——這次，是董事會自己剪自己。</p>
+          <footer>課堂連結｜蒙太奇角度</footer>
+        </blockquote>
+      </section>
+
+      <!-- 17 / 討論題 -->
+      <section class="slide finale" id="p17">
+        <p class="pageno">17 <span class="of">/ 17</span></p>
+        <h2>討論題</h2>
+        <p class="lead">四個問題，沒有標準答案——但每個答案，都要帶著證據等級一起說。</p>
         <div class="qcard">
           <p>討論題 1：如果「間諜」證據永遠停在「尚未得出結論」，這五天的報導算監督權力，還是未審先判？</p>
         </div>
@@ -565,8 +627,11 @@
         <div class="qcard">
           <p>討論題 3：Sweeney 說記者對董事會「心理操縱」——媒體報導本來就會影響董事會，這條線要畫在哪裡？</p>
         </div>
+        <div class="qcard">
+          <p>討論題 4：董事會 11/17 說不回鍋、11/23 全票通過回鍋——如果這是剪接課的素材，你會怎麼教學生判斷「官方說法」的有效期限？</p>
+        </div>
         <div class="sources">
-          <h3>資料來源（截至 11/15）</h3>
+          <h3>資料來源（截至 12/03）</h3>
           <ul>
             <li>路透社：黃仁勳請辭、克瑞斯任臨時執行長——<a href="https://www.reuters.com/business/retail-consumer/nvidia-ceo-jensen-huang-step-down-big-blow-ai-boom-2026-11-12/" target="_blank" rel="noopener">reuters.com</a></li>
             <li>中央社：輝達財務長克瑞斯任臨時執行長——<a href="https://www.cna.com.tw/news/aopl/202611130002.aspx" target="_blank" rel="noopener">cna.com.tw</a></li>
@@ -578,6 +643,15 @@
             <li>【已證實】11/3 期中選舉結果：民主黨贏下參眾兩院（眾院 254 席對 167 席、參院翻 8 席）；新國會 2027 年 1 月上任後民主黨掌握傳喚權</li>
             <li>【評論／分析】郭明錤 X 貼文：短期利空出盡、Google TPU 為最大受益者（聯發科、Broadcom 為焦點）、接班影響最快 2028 年浮現、產能預訂與規格升級為供應鏈觀察核心</li>
             <li>【評論】Ryan Wang X 文章（2026-11-14，作者標示 Ryan × Grok Bot）：黃仁勳與台灣的三角問題——<a href="https://x.com/ryanwang/status/2121550588504834505" target="_blank" rel="noopener">x.com/ryanwang</a>（文內辭職日期寫為 11/11 有誤，實際為 11/12 官方宣布）</li>
+            <li>【已證實】輝達 11/17 Q3 FY2027 財報新聞稿與 Form 8-K：營收 1,158 億美元、資料中心 1,076 億、non-GAAP EPS 2.68 美元、Q4 指引 1,300 億美元；財報電話會由 Kress 主持、董事會主席 Harvey Jones 表示無意讓黃仁勳回鍋</li>
+            <li>【已證實】輝達 11/23 回鍋新聞稿與 Form 8-K（Form 8-K, 2026-11-23）：董事會全票通過，黃仁勳立即回任總裁、執行長與董事，Kress 回任財務長、Jones 續任主席，獨立調查繼續進行</li>
+            <li>【已證實／議員說法】眾院外交委員會民主黨 Meeks 12/1 訪談後聲明：黃仁勳宣誓承認部分晶片被轉運至中國、承認刪除訊息、白宮曾提醒作證謹慎；H200 放行前輝達捐 2,500 萬美元白宮宴會廳一項為議員說法、未經輝達證實；共和黨 Mast 同日表達不滿意</li>
+            <li>【已證實】黃仁勳提交參議院銀行委員會的書面證詞（2026-12-03）：Megaspeed 說法由「據我所知沒有轉運」改為「想查個水落石出、繼續調查配合政府」；同時維持未將管制晶片售予據信會轉運的客戶；另稱從未向 Alice Huang 提供敏感機密、從未接獲美方防禦簡報——<a href="https://longbridge.com/en/news/307563013" target="_blank" rel="noopener">longbridge.com（證詞全文轉載）</a></li>
+            <li>【報導】WSJ〈Five Takeaways From Jensen Huang's Marathon Interview〉：12/1 國會 12 小時逐字訪談重點整理</li>
+            <li>【已證實】12/3 參院公開聽證結果：黃仁勳親口承認晶片遭走私至中國、參院投票傳喚 Lutnick 於 12/17 作證——<a href="https://www.knkx.org/2026-12-03/what-we-learned-from-nvidia-ceo-jensen-huangs-senate-testimony" target="_blank" rel="noopener">KNKX／NPR：聽證會四個重點</a>；<a href="https://www.usatoday.com/story/news/politics/2026/12/03/jensen-huang-nvidia-senate-hearing-appearance-updates--live/93015935007/" target="_blank" rel="noopener">USA Today 現場直播紀錄</a></li>
+            <li>【報導】AP（11/19）：董事會拒絕黃仁勳回鍋提議；董事會聘 Heidrick &amp; Struggles 尋找永久 CEO 並成立貿易安全委員會</li>
+            <li>【已證實】評級機構動作：穆迪 11/18 維持 Aa1、展望由正向調為穩定；標普 11/25 將 NVDA 的 AA 評級列入負面觀察（90 天審查，理由為治理與關鍵人物風險）</li>
+            <li>【已證實】股價：11/20 收 52 週低點 124.50 美元（11/12–11/20 累跌 24%）；11/23 單日漲 31%、市值單日增加約 9,600 億美元，11/24 回吐約 6%；Finnhub：NVDA 12/2 收盤價 151.72 美元</li>
             <li>照片：黃仁勳（global-esports.news）、Tim Sweeney（SIGGRAPH Blog）、Colette Kress（Clay／NVIDIA 公關照）、輝達總部（Wikimedia 影像轉載）</li>
           </ul>
         </div>
